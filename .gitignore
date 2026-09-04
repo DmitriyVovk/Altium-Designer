@@ -3,9 +3,13 @@
 # Keep this .gitignore
 !.gitignore
 
-# Unignore Documents and its contents
-!/Documents
-!/Documents/**
+# Unignore shared schematic sources and their contents
+!/CommonSch
+!/CommonSch/**
+
+# Unignore the fan controller project sources and its contents
+!/Fan
+!/Fan/**
 
 # Allow the libs directory itself so we can selectively re-allow one subtree
 !/libs
@@ -17,8 +21,12 @@
 !/libs/Personal_Libraries
 !/libs/Personal_Libraries/**
 
-# Explicitly ignore History subfolders inside the allowed paths
-/libs/Personal_Libraries/History/
-/Documents/History/
+# Explicitly ignore Altium-generated data inside allowed paths
+**/History/
+**/__Previews/
+**/Project Logs for */
+**/Project Outputs for */
+*.LOG
+*.log
 
 # End
